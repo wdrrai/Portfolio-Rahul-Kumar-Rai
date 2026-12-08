@@ -1,0 +1,50 @@
+/* locations.html */
+.hero-stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.hero-stats div {
+  background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .14); border-radius: 14px; padding: 12px 18px;
+}
+.hero-stats b { display: block; font: 800 26px/1.1 var(--display); }
+.hero-stats span { font-size: 13px; color: #9fb2c4; }
+
+.imap { --panel-w: 360px; }
+.imap-stage svg { max-height: 780px; }
+
+.block { margin-top: 64px; }
+.block > h2 { font-size: clamp(24px, 3vw, 32px); margin-bottom: 22px; }
+
+.state-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.st-card {
+  background: var(--paper); border: 1px solid var(--line); border-top: 4px solid var(--c);
+  border-radius: 16px; padding: 22px;
+}
+.st-card h3 { font-size: 19px; color: var(--c); }
+.st-card h3 small { font: 500 13px var(--font); color: var(--muted); }
+.st-card .meta { font-size: 13.5px; color: var(--muted); margin: 4px 0 12px; }
+.st-card ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 12px; margin-bottom: 12px; font-weight: 500; font-size: 14.5px; }
+.st-card li { display: flex; align-items: center; gap: 6px; }
+.st-card li b {
+  width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--c); color: #fff; font-size: 11.5px;
+}
+.st-card > p:last-child { font-size: 14px; color: var(--ink-2); }
+
+.table-wrap { overflow-x: auto; box-shadow: none; }
+.loc-table { width: 100%; border-collapse: collapse; font-size: 14.5px; min-width: 920px; }
+.loc-table th {
+  text-align: left; background: var(--navy); color: #fff; font-weight: 600; font-size: 13px;
+  padding: 13px 14px;
+}
+.loc-table td { padding: 13px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.loc-table tbody tr { box-shadow: inset 4px 0 0 var(--c); }
+.loc-table tbody tr:hover { background: #faf9f6; }
+.loc-table .num {
+  width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+  background: var(--c); color: #fff; font-weight: 700; font-size: 12.5px;
+}
+.loc-table .mono { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.loc-table .r { text-align: right; }
+.loc-table .info { color: var(--ink-2); max-width: 420px; }
+.note { font-size: 13px; color: var(--muted); margin-top: 14px; }
+
+@media (max-width: 960px) { .state-cards { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .state-cards { grid-template-columns: 1fr; } }
